@@ -17,12 +17,12 @@ I build digital products and websites, design software systems, and manage the i
 
 ## Technology Stack
 
-- **Linux & Systems:** Ubuntu, Arch, Bash, SSH, systemd, server administration
-- **Infrastructure:** Docker, Caddy, Cloudflare, VPS deployment
-- **Backend:** PHP, Node.js, NestJS, Laravel, REST APIs
-- **Frontend:** TypeScript, JavaScript, React, Astro, Next.js, Tailwind CSS
-- **Data:** PostgreSQL, Redis, SQL, Prisma
-- **Engineering:** Git, GitHub, CI/CD, WordPress, AI agents, Agentic team
+- **Linux & Systems:**   Ubuntu, Arch, Bash, SSH, systemd, server administration
+- **Infrastructure:**    Docker, Caddy, Cloudflare, VPS deployment
+- **Backend:**           PHP, Node.js, NestJS, Laravel, REST APIs
+- **Frontend:**          TypeScript, JavaScript, React, Astro, Next.js, Tailwind CSS
+- **Data:**              PostgreSQL, Redis, SQL, Prisma
+- **Engineering:**       Git, GitHub, CI/CD, WordPress, AI agents, Agentic team
 
 ## Engineering Philosophy
 
@@ -31,6 +31,7 @@ As an astrophysicist, my analytical approach offers a comprehensive perspective 
 ## Currently Exploring
 
 Linux · Self-hosting · Infrastructure automation · Local AI · Agentic team engineering · Open-Source development · and some new ideas :)
+
 ---
 
 *Stay curious. Keep building.*
