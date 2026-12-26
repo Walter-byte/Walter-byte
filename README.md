@@ -1,102 +1,36 @@
-# Hello World, I'm Walter.
+# Hello World, I'm Walter. 
 
-I’m a web developer and product builder focused on creating practical digital products, scalable systems, and thoughtful user experiences.
+**Developer · Product Builder · Linux Enthusiast**
 
-I enjoy working across the entire lifecycle of a product:
-from idea and architecture → implementation → deployment → maintenance.
+I build digital products and websites, design software systems, and manage the infrastructure behind them. My background in astrophysics and astronomy shapes my analytical approach to engineering.
 
-My current focus is on building SaaS products, modern web applications, and reliable infrastructure while using AI-assisted engineering workflows to move faster without compromising quality.
+[Website](https://walterbyte.com) · [Email](mailto:walteribd@proton.me) 🚀 
 
+## Featured Projects
+
+| Project | Focus |
+| :--- | :--- |
+| **Walterbyte** | My observatory of featured products and experiments |
+| **Radio QQ** | Internet radio, broadcasting automation, and management |
+| **BikePro 2.0** | Modern e-commerce platform |
+| **WCTM** | SaaS Telegram-powered WooCommerce management platform |
+
+## Technology Stack
+
+- **Linux & Systems:** Ubuntu, Arch, Bash, SSH, systemd, server administration
+- **Infrastructure:** Docker, Caddy, Cloudflare, VPS deployment
+- **Backend:** PHP, Node.js, NestJS, Laravel, REST APIs
+- **Frontend:** TypeScript, JavaScript, React, Astro, Next.js, Tailwind CSS
+- **Data:** PostgreSQL, Redis, SQL, Prisma
+- **Engineering:** Git, GitHub, CI/CD, WordPress, AI agents, Agentic team
+
+## Engineering Philosophy
+
+As an astrophysicist, my analytical approach offers a comprehensive perspective on complex challenges; performance, reliability, and intentional design remain my principal priorities.
+
+## Currently Exploring
+
+Linux · Self-hosting · Infrastructure automation · Local AI · Agentic team engineering · Open-Source development · and some new ideas :)
 ---
 
-## 🚀 Current Projects
-
-### 🌱 WCTM — WooCommerce Telegram Management SaaS
-
-A SaaS platform that allows WooCommerce store owners to manage their stores directly through Telegram.
-
-The goal is to turn Telegram into a powerful business interface:
-- order management
-- store operations
-- automation workflows
-- notifications and actions through conversational interfaces
-
-**Stack:**
-`NestJS` · `PostgreSQL` · `Prisma` · `Docker` · `Redis` · `BullMQ` · `Telegram Bot API` · `WordPress`
-
----
-
-### 🚀 Walterbyte
-
-My personal space for experiments, ideas, and digital products.
-
-A place where I explore:
-- web technologies
-- product design
-- automation
-- AI-assisted development workflows
-
----
-
-## 🛠️ Technologies I Work With
-
-### Frontend
-`React` · `Astro` · `Vite` · `JavaScript` · `TypeScript` · `HTML` · `CSS`
-
-### Backend
-`Node.js` · `NestJS` · `REST APIs` · `Prisma`
-
-### Databases & Infrastructure
-`PostgreSQL` · `Redis` · `Docker` · `Docker Compose` · `Linux` · `Caddy`
-
-### Platforms & Tools
-`Linux` · `Git` · `GitHub Actions` · `Cloudflare` · `Wordpress`
-
-### AI-Assisted Development
-I actively experiment with AI-native software workflows:
-- architecture planning
-- code generation
-- reviews
-- documentation
-- iterative development systems
-
----
-
-## 🧠 How I Build
-
-I believe good software comes from combining:
-
-- clear product goals
-- strong architecture
-- clean engineering practices
-- continuous iteration
-- thoughtful user experience
-
-I enjoy building systems where technology serves a real purpose.
-
----
-
-## 📌 Currently Learning & Exploring
-
-- DevOps
-- SaaS architecture patterns
-- AI-powered developer workflows
-- automation systems
-- scalable backend design
-- product engineering
-
----
-
-## 🤝 Let's Connect
-
-I’m always interested in:
-
-- product ideas
-- AI ideas
-- collaborations
-- technology discussions
-
-
-walteribd@proton.me
-
-⭐ Thanks for visiting my profile! 
+*Stay curious. Keep building.*
